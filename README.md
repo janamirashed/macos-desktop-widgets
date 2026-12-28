@@ -1,6 +1,29 @@
+<div align="center">
+
 # macOS Desktop Widgets
 
-macOS-style desktop widgets for GNOME Shell, with widget previews, configurable appearance, and account integrations.
+**macOS-style desktop widgets for GNOME Shell, with widget previews, configurable appearance, and account integrations.**
+
+[![GNOME Shell](https://img.shields.io/badge/GNOME%20Shell-45--51-4A86CF?style=flat-square&logo=gnome&logoColor=white)](https://extensions.gnome.org/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)](https://www.gnu.org/licenses/gpl-3.0.html)
+
+<sub>
+<a href="#overview">Overview</a> &nbsp;·&nbsp;
+<a href="#choose-your-gnome-version">GNOME Versions</a> &nbsp;·&nbsp;
+<a href="#requirements">Requirements</a> &nbsp;·&nbsp;
+<a href="#install">Install</a> &nbsp;·&nbsp;
+<a href="#add-and-customize-widgets">Customize</a> &nbsp;·&nbsp;
+<a href="#set-up-accounts">Accounts</a> &nbsp;·&nbsp;
+<a href="#troubleshooting">Troubleshooting</a>
+</sub>
+
+</div>
+
+---
+
+## Overview
 
 ![Preview of sixteen desktop widgets, including Weather, Calendar, LeetCode, and Codeforces](widgets-overview.png)
 
@@ -9,6 +32,8 @@ macOS-style desktop widgets for GNOME Shell, with widget previews, configurable 
 - Separate Codeforces upcoming contests and personal rating widgets.
 - Celsius/Fahrenheit weather controls and calendar colors that follow the system appearance.
 - Google mail and calendar through GNOME Online Accounts and the bundled account helper.
+
+---
 
 ## Choose your GNOME version
 
@@ -21,7 +46,7 @@ gnome-shell --version
 Download the matching **release asset** from this repository's **Releases** page:
 
 | GNOME Shell | Download filename | Testing status |
-| --- | --- | --- |
+| ---: | :--- | :--- |
 | 45 | `macos-widgets-gnome-45.zip` | Version-adapted; desktop testing needed |
 | 46 | `macos-widgets-gnome-46.zip` | Based on the working GNOME 46 desktop version |
 | 47 | `macos-widgets-gnome-47.zip` | Version-adapted; desktop testing needed |
@@ -34,6 +59,8 @@ All editions have syntax, schema, packaging, and targeted regression checks. The
 
 Each package supports one GNOME major version. All packages share the extension ID `peachos-widgets@peachos`, so install only the edition matching your desktop. It replaces an existing installation with that ID.
 
+---
+
 ## Requirements
 
 - GNOME Shell matching the selected package, GJS, Soup 3, GdkPixbuf, Pango, and Rsvg.
@@ -42,6 +69,8 @@ Each package supports one GNOME major version. All packages share the extension 
 - Google integration: GNOME Online Accounts with the relevant mail/calendar permissions.
 
 Package names vary by distribution. The installer does not download dependencies. iCloud Mail, Outlook, and remote Photos retain their external-helper requirements; the bundled Google helper does not provide those services.
+
+---
 
 ## Install
 
@@ -60,6 +89,8 @@ Log out and back in to load the extension. On an X11 session that supports Shell
 
 For a source checkout, use `bash install.sh` inside the matching `new/gnome-XX/` folder. The repository root is the development version; use a version-specific package for installation.
 
+---
+
 ## Add and customize widgets
 
 1. Open **Quick Settings** in the top-right corner and select **Widgets** / **Manage Widgets**.
@@ -67,6 +98,8 @@ For a source checkout, use `bash install.sh` inside the matching `new/gnome-XX/`
 3. Use edit mode to move or remove widgets; press **Esc** to finish.
 
 Choose **°C** or **°F** under Weather in the picker. Calendar's **System** appearance follows system colors and light/dark appearance. Screen Time measures local usage while the extension runs; it starts collecting history after use.
+
+---
 
 ## Set up accounts
 
@@ -88,6 +121,8 @@ Codeforces upcoming contests work without an account. The separate rating widget
 
 Add your Google account in **Settings → Online Accounts** and allow the relevant mail and calendar access. The extension includes its Python bridge, so no separate `pearos-google` installation is needed. If access fails, check the account's permissions and reconnect it in Online Accounts.
 
+---
+
 ## Troubleshooting
 
 - **Extension fails to load:** check `gnome-shell --version` and use the matching ZIP. Reload the session after replacing extension files.
@@ -97,6 +132,8 @@ Add your Google account in **Settings → Online Accounts** and allow the releva
 - **No Screen Time history:** leave the extension running during normal use. It does not import older usage history.
 
 For bug reports, include the GNOME version, distribution, Wayland/X11 session, widget name, and steps to reproduce. Remove cookies, tokens, and private account content from logs or screenshots.
+
+---
 
 ## Uninstall
 
@@ -108,6 +145,19 @@ bash uninstall.sh
 
 Log out and back in afterward. The uninstaller removes the extension; saved settings, keyring entries, and fonts are not removed by that script.
 
+---
+
 ## License and attribution
 
 GPL-3.0. Preserve upstream copyright and attribution notices when redistributing. Service logo sources are listed in [icons/app/SOURCES.md](icons/app/SOURCES.md).
+
+---
+
+<div align="center">
+<sub>
+<strong>Jana Rashed</strong> &nbsp;·&nbsp;
+<a href="https://github.com/janamirashed">GitHub</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/jana-rashed/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="https://janamirashed.github.io/my-portfolio/">Portfolio</a>
+</sub>
+</div>
