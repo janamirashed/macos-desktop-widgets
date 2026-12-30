@@ -2,12 +2,10 @@
 
 # macOS Desktop Widgets
 
-**macOS-style desktop widgets for GNOME Shell, with widget previews, configurable appearance, and account integrations.**
-
-[![GNOME Shell](https://img.shields.io/badge/GNOME%20Shell-45--51-4A86CF?style=flat-square&logo=gnome&logoColor=white)](https://extensions.gnome.org/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
-[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)](https://www.gnu.org/licenses/gpl-3.0.html)
+[![GNOME Shell](https://img.shields.io/badge/GNOME_Shell-45--51-4A86CF?style=flat-square&logo=gnome&logoColor=white)](https://extensions.gnome.org/)
+[![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Shell](https://img.shields.io/badge/Shell-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
+[![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)](https://www.gnu.org/licenses/gpl-3.0.html)
 
 <sub>
 <a href="#overview">Overview</a> &nbsp;·&nbsp;
@@ -22,6 +20,8 @@
 </div>
 
 ---
+
+macOS-style desktop widgets for GNOME Shell, with widget previews, configurable appearance, and account integrations.
 
 ## Overview
 
