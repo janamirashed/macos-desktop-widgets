@@ -2,6 +2,7 @@
 
 # macOS Desktop Widgets
 
+[![CI](https://img.shields.io/github/actions/workflow/status/janamirashed/macos-desktop-widgets/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/janamirashed/macos-desktop-widgets/actions/workflows/ci.yml)
 [![GNOME Shell](https://img.shields.io/badge/GNOME_Shell-45--51-4A86CF?style=flat-square&logo=gnome&logoColor=white)](https://extensions.gnome.org/)
 [![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Shell](https://img.shields.io/badge/Shell-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
